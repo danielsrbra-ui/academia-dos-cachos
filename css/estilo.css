@@ -1,13 +1,13 @@
 /* Academia dos Cachos — estilo comum das 4 páginas */
 :root{
-  --roxo:#7b2d62;        /* cards e destaques */
-  --vinho:#522c45;       /* faixa do topo e rodapé */
-  --onda:#9f2c45;        /* onda vermelha do contato */
-  --rosa:#e8337e;
-  --verde:#00c400;
-  --verde-escuro:#00a300;
+  --roxo:#513C99;        /* cards e destaques */
+  --vinho:#403388;       /* faixa do topo e rodapé */
+  --onda:#BD1458;        /* onda vermelha do contato */
+  --rosa:#E9096E;
+  --verde:#DD105B;
+  --verde-escuro:#BD1458;
   --amarelo:#ffc800;
-  --cinza:#c8c8c8;
+  --cinza:#C0BFBE;
   --cinza-claro:#d7d7d7;
   --texto:#1a1a1a;
   --vermelho:#d0021b;
@@ -39,19 +39,19 @@ section{padding:56px 0}
 .btn-menu span{display:block;height:5px;border-radius:4px;background:var(--vinho);margin:6px 0;transition:.25s}
 
 /* ---------- herói (arte pronta) ---------- */
-.heroi{position:relative;display:block;background:#2b1424}
+.heroi{position:relative;display:block;background:#2a2266}
 .heroi img{width:100%}
 .heroi .cta-heroi{position:absolute;inset:0}
 
 /* ---------- botões ---------- */
 .btn{display:inline-block;background:var(--verde);color:#fff;font-weight:600;font-size:17px;text-decoration:none;text-align:center;
   padding:13px 28px;min-width:min(100%,360px);border-radius:6px;border:0;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;
-  box-shadow:0 6px 18px rgba(0,196,0,.25)}
+  box-shadow:0 6px 18px rgba(221,16,91,.28)}
 .btn:hover{background:var(--verde-escuro);transform:translateY(-2px)}
-.btn.claro{color:#111;font-weight:500}
+.btn.claro{color:#fff;font-weight:500}
 .btn.grande{font-size:22px;min-width:min(100%,480px);padding:16px 28px}
-.btn.amarelo{background:var(--amarelo);color:#111;font-size:22px;font-weight:600;box-shadow:0 6px 18px rgba(255,200,0,.3)}
-.btn.amarelo:hover{background:#f0b800}
+.btn.amarelo{background:linear-gradient(90deg,#E9096E,#9E5AB3);color:#fff;font-size:22px;font-weight:600;box-shadow:0 6px 18px rgba(233,9,110,.3)}
+.btn.amarelo:hover{background:linear-gradient(90deg,#DD105B,#7F50AD)}
 .bloco-btn{text-align:center;padding:8px 0 0}
 
 /* ---------- títulos ---------- */
@@ -106,7 +106,7 @@ section{padding:56px 0}
 .curso .btn{width:100%;min-width:0}
 .curso.inv .curso-foto{order:-1}
 .curso-foto{display:block;border-radius:var(--raio);overflow:hidden;transition:transform .25s,box-shadow .25s}
-.curso-foto:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(123,45,98,.25)}
+.curso-foto:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(81,60,153,.25)}
 
 /* ---------- passos ---------- */
 .passos{max-width:1000px;margin:56px auto 0;display:grid;gap:30px}
