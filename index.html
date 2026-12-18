@@ -20,7 +20,15 @@
 <div class="faixa-topo"></div>
 <header class="cabecalho">
   <div class="container">
+    <button class="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <a class="logo" href="index.html" aria-label="Academia dos Cachos — início"><img src="img/logo-ac.webp" alt="Academia dos Cachos" width="624" height="597"></a>
+    <nav aria-label="Menu principal"><ul class="menu">
+      <li><a href="index.html" class="ativo">Início</a></li>
+      <li><a href="index.html#naty">Quem é Naty Sena</a></li>
+      <li><a href="index.html#marcas">Marcas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul></nav>
+    <a class="btn-topo" href="cursos-online.html">Cursos on-line</a>
   </div>
 </header>
 
@@ -45,27 +53,53 @@
   </div>
 </section>
 
-<section>
-  <div class="estreito">
-    <h2 class="titulo-fun surge">Metodologia que mudou mais de 10.000 salões de beleza! <span class="roxo">Conheça a história da Naty Sena e a Academia dos Cachos.</span></h2>
-    <button class="video surge" data-video="home" aria-label="Assistir ao vídeo">
-      <span class="play"><i></i></span>
-      <span class="aviso">Vídeo em breve</span>
-    </button>
-  </div>
-</section>
-
 <section id="naty">
   <div class="container duas">
     <div class="surge">
+      <p class="selo-txt">Fundadora · Especialista · Educadora</p>
       <h2>Quem é Naty Sena</h2>
-      <p>Fundadora do Instituto Cacho Natural, um dos maiores salões especializados em cabelos crespos e cacheados do Brasil, Naty Sena é referência nacional quando o assunto é curvatura. Com 11 anos de experiência como tricologista, terapeuta capilar e visagista, Naty construiu uma carreira sólida unindo conhecimento técnico profundo e prática diária no atendimento.</p>
-      <p>Ao longo da sua trajetória, já impactou mais de 10 mil mulheres, conduzindo processos de transição capilar com acolhimento, segurança e resultados transformadores, sempre valorizando a identidade e a naturalidade de cada fio.</p>
-      <p>Hoje, além de liderar o Instituto, Naty dedica sua missão a formar profissionais que desejam elevar o padrão de atendimento, dominar a ciência das curvaturas e entregar excelência no cuidado com cabelos com textura.</p>
+      <p class="destaque">Tricologista, terapeuta capilar e visagista, Naty Sena dedica há mais de 11 anos sua carreira aos cabelos crespos, cacheados e ondulados.</p>
+      <p>É fundadora da <strong>Naty Sena Origens</strong>, centro especializado em cabelos com curvatura, e da <strong>Cacho Natural Cosméticos</strong>, linha profissional e home care presente em todo o Brasil. Duas marcas que nasceram da prática e se consolidaram pelo resultado.</p>
+      <p>Mais de 10 mil mulheres já passaram por suas mãos e pelas da sua equipe, em transições capilares, tratamentos e transformações conduzidas com técnica, acolhimento e respeito à identidade de cada fio.</p>
+      <p>Da cadeira do salão nasceu um método. Do método, uma marca de cosméticos. E da marca, a <strong>Academia dos Cachos</strong>, onde Naty ensina a profissionais de todo o país aquilo que pratica e valida todos os dias.</p>
+      <ul class="numeros">
+        <li><b>+11</b><span>anos de carreira</span></li>
+        <li><b>+10 mil</b><span>mulheres atendidas</span></li>
+        <li><b>3</b><span>marcas criadas</span></li>
+      </ul>
     </div>
     <img class="foto-arred surge" src="img/naty-salao.webp" alt="Naty Sena atendendo uma cliente de cabelo crespo no salão" width="900" height="647" loading="lazy">
   </div>
-  <div class="bloco-btn" style="margin-top:48px"><a class="btn" href="cursos-online.html">Conhecer nossos Cursos</a></div>
+</section>
+
+<section id="marcas" class="marcas">
+  <div class="container">
+    <h2 class="titulo-fun surge">Marcas criadas por Naty Sena. <span class="roxo">Marcas validadas todos os dias.</span></h2>
+    <p class="sub-marcas surge">Um ecossistema construído do zero: o salão onde o método nasce, os cosméticos que o levam para casa e a escola que o ensina a outras profissionais.</p>
+    <div class="cards-marcas">
+      <article class="marca surge">
+        <span class="etapa">O salão</span>
+        <div class="marca-logo"><span class="logo-origens" role="img" aria-label="Naty Sena Origens"></span></div>
+        <h3>Naty Sena Origens</h3>
+        <p>Centro especializado em cabelos cacheados, crespos e ondulados em Volta Redonda (RJ). É onde o método é aplicado e validado diariamente, cliente após cliente.</p>
+        <a href="https://natysenaorigens.com.br/" target="_blank" rel="noopener">Conhecer o salão →</a>
+      </article>
+      <article class="marca surge">
+        <span class="etapa">Os cosméticos</span>
+        <div class="marca-logo"><img src="img/logo-cacho-natural.webp" alt="Cacho Natural Cosméticos" width="480" height="86" loading="lazy"></div>
+        <h3>Cacho Natural Cosméticos</h3>
+        <p>Linha profissional e home care criada a partir da experiência no salão, para levar o resultado das cadeiras para a rotina das clientes em todo o Brasil.</p>
+        <a href="https://cachonaturalcosmeticos.com.br/" target="_blank" rel="noopener">Conhecer a linha →</a>
+      </article>
+      <article class="marca surge">
+        <span class="etapa">O ensino</span>
+        <div class="marca-logo"><img src="img/logo-ac.webp" alt="Academia dos Cachos" width="250" height="239" loading="lazy" class="ac"></div>
+        <h3>Academia dos Cachos</h3>
+        <p>O braço educacional que transforma anos de prática em treinamentos claros e aplicáveis para cabeleireiras que querem dominar as curvaturas.</p>
+        <a href="cursos-online.html">Ver os cursos on-line →</a>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section>
@@ -73,7 +107,7 @@
     <img class="seta" src="img/seta-circulo.webp" alt="" width="52" height="52">
     <h2 class="titulo-fun surge">Por que estudar com ela? <span class="roxo">Aprender com Naty Sena é ter acesso a uma especialista que vive diariamente a realidade dos cabelos com curvatura.</span></h2>
     <ul class="lista cinza lista-2col surge">
-      <li><strong>Autoridade nacional:</strong> À frente de um dos maiores salões especializados em curvaturas do país, com resultados consistentes.</li>
+      <li><strong>Autoridade construída na prática:</strong> Fundadora da Naty Sena Origens e da Cacho Natural Cosméticos, com resultados consistentes no salão e nos produtos.</li>
       <li><strong>Experiência de verdade:</strong> Mais de 11 anos atendendo cabelos do 2A ao 4C, unindo técnica, tricologia e prática diária.</li>
       <li><strong>Didática clara e aplicada:</strong> Naty explica de forma simples e objetiva, tornando fácil colocar em prática no salão.</li>
       <li><strong>Impacto Real:</strong> Mais de 10 mil mulheres transformadas por sua metodologia e abordagem acolhedora.</li>
