@@ -85,7 +85,7 @@ section{padding:56px 0}
 /* ---------- duas colunas ---------- */
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .duas h2{font-family:var(--fonte-titulo);font-weight:600;font-size:clamp(24px,2.4vw,36px);margin-bottom:16px}
-.duas p{font-size:15px;text-align:justify;margin-bottom:16px}
+.duas p{font-size:15px;text-align:left;margin-bottom:16px}
 .foto-arred{border-radius:var(--raio);overflow:hidden}
 
 /* ---------- listas ---------- */
@@ -102,7 +102,7 @@ section{padding:56px 0}
 /* ---------- cursos ---------- */
 .curso{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:56px}
 .curso h3{font-family:var(--fonte-titulo);font-weight:600;font-size:clamp(24px,2.2vw,34px);margin-bottom:14px}
-.curso p{font-size:15px;text-align:justify;margin-bottom:34px}
+.curso p{font-size:15px;text-align:left;margin-bottom:34px}
 .curso .btn{width:100%;min-width:0}
 .curso.inv .curso-foto{order:-1}
 .curso-foto{display:block;border-radius:var(--raio);overflow:hidden;transition:transform .25s,box-shadow .25s}
