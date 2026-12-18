@@ -121,7 +121,7 @@ document.querySelectorAll(".form-zap").forEach(form => {
 /* animação suave ao rolar */
 const io = "IntersectionObserver" in window ? new IntersectionObserver(es => {
   es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visivel"); io.unobserve(e.target); } });
-}, { threshold: .12 }) : null;
+}, { threshold: 0, rootMargin: "0px 0px 120px 0px" }) : null;
 document.querySelectorAll(".surge").forEach(el => io ? io.observe(el) : el.classList.add("visivel"));
 
 document.querySelectorAll(".ano").forEach(s => s.textContent = new Date().getFullYear());
